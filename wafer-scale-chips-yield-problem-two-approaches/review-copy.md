@@ -20,7 +20,7 @@ suggestedInternalLinks: ["/chiplets-uci-standard", "/cooling-inside-silicon", "/
 
 - **The obstacle:** No wafer comes out of a fab defect-free. A chip the size of a whole wafer will always contain flaws, which is why Gene Amdahl's Trilogy Systems, founded in 1980 to build fault-tolerant wafer-scale chips, found its designs feasible but too expensive to produce.
 - **Approach one — build it whole and route around defects:** Cerebras makes a single 46,225 mm² chip with 970,000 physical cores and ships 900,000 of them active. Its cores are so small (about 0.05 mm²) that, by Cerebras' estimate, a wafer's worth of defects costs 2.2 mm² of silicon, against 361 mm² for the same defect rate across 72 GPU-sized dies.
-- **Approach two — test pieces first, then assemble a wafer:** A UCLA–Illinois prototype bonded 2,048 pre-tested chiplets onto a wafer-scale silicon substrate. Doubling the [Fundamentals of Semiconductor Manufacturing](https://www.amazon.com/dp/0471468347?tag=isocline-20) raised per-chiplet bonding yield from 81.46% to 99.998%, and a second independent network cut disconnected paths from over 12% to under 2% when five chiplets failed.
+- **Approach two — test pieces first, then assemble a wafer:** A UCLA–Illinois prototype bonded 2,048 pre-tested chiplets onto a wafer-scale silicon substrate. Doubling the [Fundamentals of Semiconductor Manufacturing](https://www.amazon.com/s?k=Fundamentals%20of%20Semiconductor%20Manufacturing&tag=isocline-20) raised per-chiplet bonding yield from 81.46% to 99.998%, and a second independent network cut disconnected paths from over 12% to under 2% when five chiplets failed.
 - **The foundry has chosen a direction:** TSMC's SoW-X, a CoWoS-based wafer-sized system claimed at 40 times the computing power of current CoWoS, is scheduled for volume production in 2027.
 - **Yield isn't the only risk:** Tesla built Dojo from 25 chips per wafer-sized tile, then shut the program down in 2025, calling its next version "an evolutionary dead end."
 
@@ -48,7 +48,7 @@ The first is solved in the scribe lines. The wafer is still printed as a grid of
 
 ### How it handles defects
 
-Cerebras' 2019 slides stated the premise directly: it is "[Semiconductor Manufacturing Technology](https://www.amazon.com/dp/0132455569?tag=isocline-20)." The answer was redundancy built into the architecture:
+Cerebras' 2019 slides stated the premise directly: it is "[Semiconductor Manufacturing Technology](https://www.amazon.com/s?k=Semiconductor%20Manufacturing%20Technology&tag=isocline-20)." The answer was redundancy built into the architecture:
 
 - A **uniform, small core** design makes redundancy cheap.
 - **Redundant cores** replace defective ones.

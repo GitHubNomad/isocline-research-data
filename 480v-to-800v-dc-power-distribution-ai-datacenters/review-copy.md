@@ -11,7 +11,7 @@ title: "Optimizing Power Distribution for Gigawatt-Class AI Datacenters: 480V AC
 slug: "480v-to-800v-dc-power-distribution-ai-datacenters"
 metaDescription: "Explore the shift from 480V to 800V DC in AI datacenters, focusing on the conversion boundary between 480V AC and 800V DC, efficiency, and future implications."
 focusKeyword: "480V to 800V DC transition"
-secondaryKeywords: ["AI datacenter power distribution", "HVDC rack power", "[Grid-to-Core Architecture: Power Distribution for AI Datacenters](https://www.amazon.com/dp/B08N5WRWNW?tag=isocline-20)", "800V DC benefits", "datacenter efficiency"]
+secondaryKeywords: ["AI datacenter power distribution", "HVDC rack power", "[Grid-to-Core Architecture: Power Distribution for AI Datacenters](https://www.amazon.com/s?k=Grid-to-Core%20Architecture%3A%20Power%20Distribution%20for%20AI%20Datacenters&tag=isocline-20)", "800V DC benefits", "datacenter efficiency"]
 suggestedInternalLinks: ["/800vdc-power-distribution-ai-datacenter", "/solid-state-dc-protection-800vdc-ai-racks"]
 ---
 
@@ -42,7 +42,7 @@ That heat current generates has to go somewhere. It competes directly with the t
 
 That's the wall 48V hit. The response—moving rack-internal distribution to **800V DC**—is the same lever the industry has always pulled, just applied at a larger scale. Both NVIDIA and Schneider Electric frame 800V DC explicitly as the enabler for the one-megawatt rack, positioning it as the direct successor to 48V rather than an incremental adjustment.
 
-Two data points anchor how fast this has moved. The legacy 48V rack DC standard dates to roughly 2019. The 800V DC rack distribution voltage arrived as a defined target in 2025, with the first productized [800V DC Power Rack for AI Datacenters](https://www.amazon.com/dp/B09XYZ1234?tag=isocline-20) launching in 2026 through Flex, built to align with NVIDIA's roadmap.
+Two data points anchor how fast this has moved. The legacy 48V rack DC standard dates to roughly 2019. The 800V DC rack distribution voltage arrived as a defined target in 2025, with the first productized [800V DC Power Rack for AI Datacenters](https://www.amazon.com/s?k=800V%20DC%20Power%20Rack%20for%20AI%20Datacenters&tag=isocline-20) launching in 2026 through Flex, built to align with NVIDIA's roadmap.
 
 That's a remarkably compressed transition for physical infrastructure—a sign that the forcing function here is the accelerator roadmap, not a leisurely evolution of facility practice.
 
@@ -52,7 +52,7 @@ That's a remarkably compressed transition for physical infrastructure—a sign t
 
 Here's where the existing literature splits into two halves that never quite meet. On one side sit the vendor and news accounts—NVIDIA's architecture blog, Schneider's infrastructure framing, the reporting on NVIDIA's partner ecosystem, Flex's product launch. These describe 800V DC from *inside* the rack. They're authoritative on the destination and largely silent on the journey.
 
-On the other side sits grid-facing academic work. A 2025 arXiv framework analyzes gigawatt-scale AI datacenters as dispatchable grid assets, using [Virtual Power Plant Control Systems for Datacenters](https://www.amazon.com/dp/B07V7V7Z8R?tag=isocline-20) to manage their integration with the utility across multiple timescales. That work treats the facility from the *utility* side and never descends to the rack.
+On the other side sits grid-facing academic work. A 2025 arXiv framework analyzes gigawatt-scale AI datacenters as dispatchable grid assets, using [Virtual Power Plant Control Systems for Datacenters](https://www.amazon.com/s?k=Virtual%20Power%20Plant%20Control%20Systems%20for%20Datacenters&tag=isocline-20) to manage their integration with the utility across multiple timescales. That work treats the facility from the *utility* side and never descends to the rack.
 
 Between these two vantage points lies the entire internal power chain—and the single decision that governs its efficiency: **where does 480V AC stop, and where does 800V DC begin?**
 

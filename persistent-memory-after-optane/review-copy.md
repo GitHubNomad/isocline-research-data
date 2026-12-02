@@ -19,7 +19,7 @@ suggestedInternalLinks: ["/hbm-memory-bandwidth-wall", "/cxl-fundamentals", "/em
 
 ## At a Glance
 
-[Intel Optane Memory Module](https://www.amazon.com/dp/B07ZV8L6XZ?tag=isocline-20) put byte-addressable, durable memory on the DRAM bus — load/store-accessible persistence with no block layer in between. Intel wound the business down in July 2022, and the final 200-series Optane Persistent Memory DIMMs are scheduled to stop shipping in late 2025. That leaves a structural gap between DRAM (fast, volatile, expensive) and NAND (cheap, slow, block-addressed) — a gap Optane uniquely occupied.
+[Intel Optane Memory Module](https://www.amazon.com/s?k=Intel%20Optane%20Memory%20Module&tag=isocline-20) put byte-addressable, durable memory on the DRAM bus — load/store-accessible persistence with no block layer in between. Intel wound the business down in July 2022, and the final 200-series Optane Persistent Memory DIMMs are scheduled to stop shipping in late 2025. That leaves a structural gap between DRAM (fast, volatile, expensive) and NAND (cheap, slow, block-addressed) — a gap Optane uniquely occupied.
 
 The industry's answer is not another chip. It is an interconnect: [Compute Express Link (CXL) reference book](https://www.amazon.com/s?k=Compute%20Express%20Link%20CXL%20book&tag=isocline-20). But "CXL is the successor" is where most coverage stops, and it is the least interesting part of the story. The interesting part is a quieter shift hiding underneath it.
 
